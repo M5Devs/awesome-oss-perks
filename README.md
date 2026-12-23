@@ -1,8 +1,8 @@
 # Awesome OSS Perks
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/)
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org)
 
 A curated list of **verified** discounts, free tiers, credits, and sponsorships that
 technology companies offer specifically to open source projects and maintainers.
@@ -41,7 +41,7 @@ requirement is stated. Last verified: **2026-12-23**.
 
 ## Domains & DNS
 
-- **[is-a.dev](https://www.is-a.dev/)** `[100% Free]` - Free `.is-a.dev` subdomains for developers and their projects, configured by opening a pull request with a DNS record. *(Requirements: open a PR in the is-a.dev repository; the subdomain must point at your own project or developer site.)*
+- **[is-a.dev](https://www.is-a.dev/)** `[100% Free]` - Free `.is-a.dev` subdomains for developers and their projects, now offered alongside free `.is-a.bot` subdomains, configured by opening a pull request with a DNS record. *(Requirements: open a PR in the is-a.dev repository; the subdomain must point at your own project or developer site.)*
 - **[js.org](https://js.org/)** `[100% Free]` - Free `.js.org` subdomain for JavaScript projects, served through GitHub Pages. *(Requirements: JavaScript-related project with real content hosted on GitHub Pages; add a `CNAME` file and submit a pull request.)*
 
 ## Hosting, Cloud & CDN
